@@ -1,0 +1,397 @@
+:root {
+  font-family: Inter, Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #17211b;
+  background: #f4f2ed;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app-shell {
+  max-width: 1120px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 18px 16px 96px;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 2px 18px;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 31px;
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+
+.eyebrow {
+  margin: 0 0 5px;
+  color: #667065;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.screen {
+  display: grid;
+  gap: 14px;
+}
+
+.primary-action {
+  display: flex;
+  min-height: 56px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  background: #17624a;
+  font-weight: 800;
+  box-shadow: 0 12px 22px rgba(23, 98, 74, 0.18);
+}
+
+.primary-action:disabled {
+  cursor: not-allowed;
+  background: #96a09a;
+  box-shadow: none;
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.metric,
+.panel,
+.knowhow-card {
+  border: 1px solid #ded8cc;
+  border-radius: 8px;
+  background: #fffdf8;
+}
+
+.metric {
+  padding: 15px;
+}
+
+.metric span {
+  display: block;
+  color: #667065;
+  font-size: 13px;
+}
+
+.metric strong {
+  display: block;
+  margin-top: 7px;
+  font-size: 27px;
+}
+
+.panel,
+.knowhow-card {
+  padding: 15px;
+}
+
+.section-title,
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.section-title {
+  justify-content: flex-start;
+  margin-bottom: 12px;
+}
+
+.section-title h2,
+.card-header h2 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+
+.list-row,
+.knowledge-list-item {
+  display: flex;
+  width: 100%;
+  border: 0;
+  border-top: 1px solid #eee6d8;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+}
+
+.list-row {
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 0;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  min-height: 34px;
+  border: 1px solid #cfd8ce;
+  border-radius: 999px;
+  padding: 7px 11px;
+  color: #304138;
+  background: #f7faf5;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.selectable .chip.selected {
+  color: #fff;
+  border-color: #17624a;
+  background: #17624a;
+}
+
+.field {
+  display: grid;
+  gap: 7px;
+  margin-bottom: 12px;
+}
+
+.field span {
+  color: #49554d;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.field input,
+.field textarea,
+.search-box input {
+  width: 100%;
+  border: 1px solid #d8d3c7;
+  border-radius: 8px;
+  outline: none;
+  background: #fff;
+  color: #17211b;
+}
+
+.field input,
+.search-box input {
+  min-height: 44px;
+  padding: 0 12px;
+}
+
+.field textarea {
+  min-height: 88px;
+  resize: vertical;
+  padding: 12px;
+}
+
+.field input:focus,
+.field textarea:focus,
+.search-box input:focus {
+  border-color: #17624a;
+  box-shadow: 0 0 0 3px rgba(23, 98, 74, 0.12);
+}
+
+.field-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.segmented {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.segmented button {
+  min-height: 42px;
+  border: 1px solid #d8d3c7;
+  border-radius: 8px;
+  background: #fff;
+  color: #304138;
+  font-weight: 700;
+}
+
+.segmented button.active {
+  border-color: #17624a;
+  color: #fff;
+  background: #17624a;
+}
+
+.knowhow-card {
+  display: grid;
+  gap: 13px;
+  background: #fbfff9;
+}
+
+.rule-block,
+.info-block {
+  border-left: 4px solid #17624a;
+  padding-left: 11px;
+}
+
+.rule-block strong,
+.info-block strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #17624a;
+  font-size: 13px;
+}
+
+.rule-block ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.rule-block li,
+.info-block p {
+  margin: 0 0 5px;
+  line-height: 1.5;
+}
+
+.card-footer {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.card-footer span {
+  border-radius: 8px;
+  padding: 8px 10px;
+  background: #eaf2e7;
+  color: #17624a;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #d8d3c7;
+  border-radius: 8px;
+  padding: 0 10px;
+  background: #fff;
+}
+
+.search-box input {
+  border: 0;
+  padding: 0;
+  box-shadow: none;
+}
+
+.card-list {
+  display: grid;
+  gap: 8px;
+}
+
+.knowledge-list-item {
+  display: grid;
+  gap: 5px;
+  border: 1px solid #eee6d8;
+  border-radius: 8px;
+  padding: 12px;
+  background: #fff;
+}
+
+.knowledge-list-item span {
+  color: #667065;
+  font-size: 13px;
+}
+
+.bottom-nav {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 9px 16px 14px;
+  border-top: 1px solid #ded8cc;
+  background: rgba(255, 253, 248, 0.96);
+  backdrop-filter: blur(12px);
+}
+
+.bottom-nav button {
+  display: grid;
+  min-height: 52px;
+  place-items: center;
+  gap: 3px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #667065;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.bottom-nav button.active {
+  color: #17624a;
+  background: #eaf2e7;
+}
+
+.sticky-save {
+  position: sticky;
+  bottom: 82px;
+}
+
+@media (min-width: 760px) {
+  .record-layout,
+  .cards-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(360px, 0.9fr);
+    align-items: start;
+  }
+
+  .record-layout .panel:nth-of-type(2),
+  .record-layout .panel:nth-of-type(3) {
+    grid-column: 1;
+  }
+
+  .record-layout .knowhow-card,
+  .cards-layout .knowhow-card {
+    position: sticky;
+    top: 16px;
+    grid-column: 2;
+    grid-row: 1 / span 3;
+  }
+
+  .field-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .segmented {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
