@@ -5,3 +5,4 @@ dist
 .vercel
 vite.log
 vite.err.log
+*.zip
